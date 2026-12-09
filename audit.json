@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 14:45",
+ "generated": "2026-12-09 15:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -404,6 +404,17 @@
    "price": 9.97,
    "rule": "仓位上限",
    "expect": "控制总敞口",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-09 14:51",
+   "side": "buy",
+   "code": "603906",
+   "name": "龙蟠科技",
+   "price": 13.03,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
    "outcomes": {},
    "verdict": null
   }
