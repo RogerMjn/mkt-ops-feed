@@ -1,0 +1,227 @@
+[
+ {
+  "ts": "11-25 13:31",
+  "code": "515450",
+  "name": "",
+  "side": "buy",
+  "price": 1.51,
+  "tag": "二级信号",
+  "paper": true
+ },
+ {
+  "ts": "11-26 10:30",
+  "code": "159263",
+  "name": "",
+  "side": "sell",
+  "price": 1.12,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 12:19",
+  "code": "601328",
+  "name": "交通银行",
+  "side": "sell",
+  "price": 8.87,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 12:19",
+  "code": "515450",
+  "name": "",
+  "side": "sell",
+  "price": 1.49,
+  "tag": "二级信号",
+  "paper": true
+ },
+ {
+  "ts": "11-30 12:19",
+  "code": "600900",
+  "name": "长江电力",
+  "side": "buy",
+  "price": 30.96,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 12:19",
+  "code": "588170",
+  "name": "科创半导体ETF华",
+  "side": "buy",
+  "price": 0.8,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 13:49",
+  "code": "588000",
+  "name": "",
+  "side": "buy",
+  "price": 1.48,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 13:54",
+  "code": "601939",
+  "name": "建设银行",
+  "side": "sell",
+  "price": 12.19,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 13:54",
+  "code": "588000",
+  "name": "",
+  "side": "buy",
+  "price": 1.49,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 13:54",
+  "code": "588170",
+  "name": "科创半导体ETF华",
+  "side": "buy",
+  "price": 0.8,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 13:54",
+  "code": "512660",
+  "name": "",
+  "side": "buy",
+  "price": 0.98,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "11-30 13:54",
+  "code": "159915",
+  "name": "",
+  "side": "buy",
+  "price": 2.52,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "12-03 09:11",
+  "code": "588170",
+  "name": "科创半导体ETF华",
+  "side": "sell",
+  "price": 0.8,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "12-03 11:20",
+  "code": "002191",
+  "name": "劲嘉股份",
+  "side": "buy",
+  "price": 3.12,
+  "tag": "群内题材",
+  "paper": true
+ },
+ {
+  "ts": "12-03 11:22",
+  "code": "603238",
+  "name": "诺邦股份",
+  "side": "buy",
+  "price": 10.42,
+  "tag": "二级信号",
+  "paper": true
+ },
+ {
+  "ts": "12-03 11:22",
+  "code": "603238",
+  "name": "诺邦股份",
+  "side": "buy",
+  "price": 10.08,
+  "tag": "二级信号",
+  "paper": true
+ },
+ {
+  "ts": "12-09 09:58",
+  "code": "159915",
+  "name": "",
+  "side": "sell",
+  "price": 2.34,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "12-09 09:59",
+  "code": "588000",
+  "name": "",
+  "side": "sell",
+  "price": 1.46,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "12-09 11:55",
+  "code": "600031",
+  "name": "三一重工",
+  "side": "sell",
+  "price": 18.37,
+  "tag": "仓位调整",
+  "paper": true
+ },
+ {
+  "ts": "12-09 11:56",
+  "code": "588000",
+  "name": "",
+  "side": "sell",
+  "price": 1.45,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "12-09 11:56",
+  "code": "512660",
+  "name": "",
+  "side": "sell",
+  "price": 0.96,
+  "tag": "主动调仓",
+  "paper": true
+ },
+ {
+  "ts": "12-09 11:56",
+  "code": "002191",
+  "name": "劲嘉股份",
+  "side": "sell",
+  "price": 3.03,
+  "tag": "群内题材",
+  "paper": true
+ },
+ {
+  "ts": "12-09 11:57",
+  "code": "688041",
+  "name": "海光信息",
+  "side": "buy",
+  "price": 215.09,
+  "tag": "二级信号",
+  "paper": true
+ },
+ {
+  "ts": "12-09 13:34",
+  "code": "300229",
+  "name": "拓尔思",
+  "side": "buy",
+  "price": 12.42,
+  "tag": "快讯驱动",
+  "paper": true
+ },
+ {
+  "ts": "12-09 13:53",
+  "code": "300024",
+  "name": "机器人",
+  "side": "buy",
+  "price": 12.96,
+  "tag": "快讯驱动",
+  "paper": true
+ }
+]
