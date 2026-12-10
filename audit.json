@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 15:30",
+ "generated": "2026-12-10 15:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -318,8 +318,10 @@
    "price": 1.46,
    "rule": "日历纪律",
    "expect": "按时点降仓",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -0.68
+   },
+   "verdict": "neutral"
   },
   {
    "ts": "12-09 11:55",
@@ -329,8 +331,10 @@
    "price": 18.37,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -1.25
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-09 11:56",
@@ -340,8 +344,10 @@
    "price": 1.45,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -1.38
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-09 11:56",
@@ -351,8 +357,10 @@
    "price": 0.96,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -1.04
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-09 11:56",
@@ -362,8 +370,10 @@
    "price": 3.03,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -1.65
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-09 11:57",
@@ -373,8 +383,10 @@
    "price": 215.09,
    "rule": "二级信号",
    "expect": "跟随二级信号源",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -1.99
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-09 13:34",
@@ -384,8 +396,10 @@
    "price": 12.42,
    "rule": "事件驱动",
    "expect": "快讯催化",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 1.69
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-09 13:53",
@@ -408,8 +422,10 @@
    "price": 9.97,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -3.91
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-09 14:51",
@@ -419,8 +435,10 @@
    "price": 13.03,
    "rule": "事件驱动",
    "expect": "快讯催化",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 2.69
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-10 09:31",
