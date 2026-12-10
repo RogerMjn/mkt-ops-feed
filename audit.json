@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 09:30",
+ "generated": "2026-12-10 09:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -413,6 +413,28 @@
    "code": "603906",
    "name": "龙蟠科技",
    "price": 13.03,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 09:31",
+   "side": "buy",
+   "code": "600498",
+   "name": "烽火通信",
+   "price": 29.95,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 09:40",
+   "side": "buy",
+   "code": "600498",
+   "name": "烽火通信",
+   "price": 30.43,
    "rule": "事件驱动",
    "expect": "快讯催化",
    "outcomes": {},
