@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 13:30",
+ "generated": "2026-12-10 13:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -534,6 +534,28 @@
    "code": "300896",
    "name": "爱美客",
    "price": 90.16,
+   "rule": "主动调仓",
+   "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 13:30",
+   "side": "buy",
+   "code": "600584",
+   "name": "长电科技",
+   "price": 58.83,
+   "rule": "主动调仓",
+   "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 13:30",
+   "side": "buy",
+   "code": "603986",
+   "name": "兆易创新",
+   "price": 228.15,
    "rule": "主动调仓",
    "expect": "改善结构",
    "outcomes": {},
