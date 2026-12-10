@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 13:15",
+ "generated": "2026-12-10 13:30",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -501,6 +501,39 @@
    "code": "301009",
    "name": "可靠股份",
    "price": 7.74,
+   "rule": "主动调仓",
+   "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 13:17",
+   "side": "sell",
+   "code": "588170",
+   "name": "科创半导体ETF",
+   "price": 0.85,
+   "rule": "止盈",
+   "expect": "锁定利润",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 13:17",
+   "side": "sell",
+   "code": "603906",
+   "name": "龙蟠科技",
+   "price": 13.38,
+   "rule": "主动调仓",
+   "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-10 13:17",
+   "side": "buy",
+   "code": "300896",
+   "name": "爱美客",
+   "price": 90.16,
    "rule": "主动调仓",
    "expect": "改善结构",
    "outcomes": {},
