@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 09:30",
+ "generated": "2026-12-11 09:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -580,6 +580,39 @@
    "price": 228.15,
    "rule": "主动调仓",
    "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-11 09:31",
+   "side": "buy",
+   "code": "301622",
+   "name": "英思特",
+   "price": 27.2,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-11 09:32",
+   "side": "sell",
+   "code": "510210",
+   "name": "上证指数ETF富",
+   "price": 0.94,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-11 09:43",
+   "side": "sell",
+   "code": "688041",
+   "name": "海光信息",
+   "price": 204.21,
+   "rule": "止损纪律",
+   "expect": "截断亏损",
    "outcomes": {},
    "verdict": null
   }
