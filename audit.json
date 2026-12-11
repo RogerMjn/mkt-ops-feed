@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 11:00",
+ "generated": "2026-12-11 11:15",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -646,6 +646,17 @@
    "price": 6.64,
    "rule": "仓位上限",
    "expect": "控制总敞口",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-11 11:07",
+   "side": "buy",
+   "code": "603019",
+   "name": "中科曙光",
+   "price": 82.0,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
    "outcomes": {},
    "verdict": null
   }
