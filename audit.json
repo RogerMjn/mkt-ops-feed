@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 10:00",
+ "generated": "2026-12-14 10:15",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -694,6 +694,28 @@
    "price": 21.35,
    "rule": "事件驱动",
    "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-14 10:07",
+   "side": "sell",
+   "code": "301009",
+   "name": "可靠股份",
+   "price": 8.23,
+   "rule": "止盈",
+   "expect": "锁定利润",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-14 10:07",
+   "side": "sell",
+   "code": "301078",
+   "name": "孩子王",
+   "price": 6.72,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
