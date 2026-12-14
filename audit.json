@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 14:45",
+ "generated": "2026-12-14 15:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -749,6 +749,28 @@
    "price": 12.02,
    "rule": "事件驱动",
    "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-14 14:52",
+   "side": "sell",
+   "code": "600584",
+   "name": "长电科技",
+   "price": 55.35,
+   "rule": "仓位上限",
+   "expect": "控制总敞口",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-14 14:52",
+   "side": "sell",
+   "code": "301078",
+   "name": "孩子王",
+   "price": 6.59,
+   "rule": "仓位上限",
+   "expect": "控制总敞口",
    "outcomes": {},
    "verdict": null
   }
