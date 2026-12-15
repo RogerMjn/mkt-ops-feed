@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 10:00",
+ "generated": "2026-12-15 10:15",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -809,6 +809,17 @@
    "price": 54.65,
    "rule": "止损纪律",
    "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-15 10:00",
+   "side": "buy",
+   "code": "600121",
+   "name": "郑州煤电",
+   "price": 4.72,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
