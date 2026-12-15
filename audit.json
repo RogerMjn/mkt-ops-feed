@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 15:30",
+ "generated": "2026-12-15 15:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -721,8 +721,10 @@
    "price": 8.23,
    "rule": "止盈",
    "expect": "锁定利润",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 5.1
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-14 10:07",
@@ -732,8 +734,10 @@
    "price": 6.72,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 4.32
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-14 10:54",
@@ -743,8 +747,10 @@
    "price": 223.79,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -1.13
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-14 12:22",
@@ -754,8 +760,10 @@
    "price": 39.83,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -2.69
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-14 14:20",
@@ -765,8 +773,10 @@
    "price": 12.02,
    "rule": "事件驱动",
    "expect": "快讯催化",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 0.58
+   },
+   "verdict": "neutral"
   },
   {
    "ts": "12-14 14:52",
@@ -776,8 +786,10 @@
    "price": 55.35,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -0.78
+   },
+   "verdict": "neutral"
   },
   {
    "ts": "12-14 14:52",
@@ -787,8 +799,10 @@
    "price": 6.59,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 2.43
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-15 09:34",
