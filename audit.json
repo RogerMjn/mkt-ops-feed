@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 11:15",
+ "generated": "2026-12-16 11:30",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -911,6 +911,17 @@
    "price": 4.47,
    "rule": "仓位上限",
    "expect": "控制总敞口",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-16 11:17",
+   "side": "buy",
+   "code": "512880",
+   "name": "证券ETF国泰",
+   "price": 0.96,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
