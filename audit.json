@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 10:00",
+ "generated": "2026-12-16 10:15",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -889,6 +889,17 @@
    "price": 205.07,
    "rule": "止损纪律",
    "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-16 10:02",
+   "side": "buy",
+   "code": "300674",
+   "name": "宇信科技",
+   "price": 17.0,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
