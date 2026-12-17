@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 15:15",
+ "generated": "2026-12-17 15:30",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -932,8 +932,10 @@
    "price": 0.96,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -0.21
+   },
+   "verdict": "neutral"
   },
   {
    "ts": "12-16 14:52",
@@ -954,8 +956,10 @@
    "price": 5.53,
    "rule": "仓位上限",
    "expect": "控制总敞口",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 0.54
+   },
+   "verdict": "neutral"
   }
  ]
 }
