@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 11:15",
+ "generated": "2026-12-18 11:30",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -981,6 +981,17 @@
    "price": 4.42,
    "rule": "止损纪律",
    "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-18 11:23",
+   "side": "buy",
+   "code": "000951",
+   "name": "中国重汽",
+   "price": 19.43,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
    "outcomes": {},
    "verdict": null
   }
