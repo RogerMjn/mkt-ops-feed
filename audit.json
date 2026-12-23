@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 09:30",
+ "generated": "2026-12-23 09:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1033,6 +1033,39 @@
    "price": 27.82,
    "rule": "止损纪律",
    "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-23 09:38",
+   "side": "buy",
+   "code": "300157",
+   "name": "新锦动力",
+   "price": 2.97,
+   "rule": "主动调仓",
+   "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-23 09:41",
+   "side": "sell",
+   "code": "601127",
+   "name": "赛力斯",
+   "price": 40.17,
+   "rule": "止损纪律",
+   "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-23 09:42",
+   "side": "buy",
+   "code": "301421",
+   "name": "波长光电",
+   "price": 88.87,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
