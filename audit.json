@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 09:30",
+ "generated": "2026-12-24 09:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1090,6 +1090,28 @@
    "price": 6.42,
    "rule": "事件驱动",
    "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-24 09:35",
+   "side": "sell",
+   "code": "300157",
+   "name": "新锦动力",
+   "price": 2.7,
+   "rule": "止损纪律",
+   "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-24 09:35",
+   "side": "buy",
+   "code": "301190",
+   "name": "善水科技",
+   "price": 28.46,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
