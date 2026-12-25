@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 10:45",
+ "generated": "2026-12-25 11:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1188,6 +1188,17 @@
    "price": 46.31,
    "rule": "事件驱动",
    "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-25 10:55",
+   "side": "buy",
+   "code": "600036",
+   "name": "招商银行",
+   "price": 44.17,
+   "rule": "二级信号",
+   "expect": "跟随二级信号源",
    "outcomes": {},
    "verdict": null
   }
