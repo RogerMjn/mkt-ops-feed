@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 10:15",
+ "generated": "2026-12-25 10:30",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1155,6 +1155,39 @@
    "price": 10.27,
    "rule": "止损纪律",
    "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-25 10:18",
+   "side": "sell",
+   "code": "600235",
+   "name": "民丰特纸",
+   "price": 5.35,
+   "rule": "止损纪律",
+   "expect": "截断亏损",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-25 10:19",
+   "side": "buy",
+   "code": "688559",
+   "name": "海目星",
+   "price": 32.38,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-25 10:21",
+   "side": "buy",
+   "code": "002475",
+   "name": "立讯精密",
+   "price": 46.31,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
    "outcomes": {},
    "verdict": null
   }
