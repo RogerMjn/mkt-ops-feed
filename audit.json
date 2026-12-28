@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 10:45",
+ "generated": "2026-12-28 11:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1236,6 +1236,17 @@
    "price": 9.29,
    "rule": "事件驱动",
    "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 10:55",
+   "side": "buy",
+   "code": "688521",
+   "name": "芯原股份",
+   "price": 80.05,
+   "rule": "二级信号",
+   "expect": "跟随二级信号源",
    "outcomes": {},
    "verdict": null
   }
