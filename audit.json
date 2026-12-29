@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 15:45",
+ "generated": "2026-12-29 09:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1261,6 +1261,182 @@
    "price": 80.05,
    "rule": "二级信号",
    "expect": "跟随二级信号源",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:48",
+   "side": "sell",
+   "code": "600900",
+   "name": "长江电力",
+   "price": 31.12,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "300229",
+   "name": "拓尔思",
+   "price": 13.63,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "301622",
+   "name": "英思特",
+   "price": 30.35,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "603019",
+   "name": "中科曙光",
+   "price": 77.22,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "600196",
+   "name": "复星医药",
+   "price": 21.09,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "688776",
+   "name": "国光电气",
+   "price": 40.9,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "601857",
+   "name": "中国石油",
+   "price": 12.89,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "300674",
+   "name": "宇信科技",
+   "price": 20.59,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "512880",
+   "name": "证券ETF国泰",
+   "price": 0.96,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "000951",
+   "name": "中国重汽",
+   "price": 21.27,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "301421",
+   "name": "波长光电",
+   "price": 92.6,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "002483",
+   "name": "润邦股份",
+   "price": 6.17,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "688559",
+   "name": "海目星",
+   "price": 32.41,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "002475",
+   "name": "立讯精密",
+   "price": 45.07,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "sell",
+   "code": "600036",
+   "name": "招商银行",
+   "price": 44.22,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-28 23:49",
+   "side": "buy",
+   "code": "513100",
+   "name": "纳指ETF国泰",
+   "price": 2.21,
+   "rule": "动量轮动",
+   "expect": "跟随相对强势",
    "outcomes": {},
    "verdict": null
   }
