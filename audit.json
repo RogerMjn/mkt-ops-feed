@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 14:00",
+ "generated": "2026-12-29 14:15",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1503,6 +1503,17 @@
    "price": 76.5,
    "rule": "主动调仓",
    "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-29 14:09",
+   "side": "buy",
+   "code": "300426",
+   "name": "华智数媒",
+   "price": 6.89,
+   "rule": "事件驱动",
+   "expect": "快讯催化",
    "outcomes": {},
    "verdict": null
   }
