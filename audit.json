@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 10:45",
+ "generated": "2026-12-29 11:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1470,6 +1470,28 @@
    "price": 73.61,
    "rule": "主动调仓",
    "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-29 10:54",
+   "side": "buy",
+   "code": "300308",
+   "name": "中际旭创",
+   "price": 385.72,
+   "rule": "主动调仓",
+   "expect": "改善结构",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-29 10:55",
+   "side": "buy",
+   "code": "300346",
+   "name": "南大光电",
+   "price": 44.45,
+   "rule": "二级信号",
+   "expect": "跟随二级信号源",
    "outcomes": {},
    "verdict": null
   }
