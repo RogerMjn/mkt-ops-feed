@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 10:45",
+ "generated": "2026-12-30 11:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1576,6 +1576,17 @@
    "price": 82.0,
    "rule": "止盈",
    "expect": "锁定利润",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-30 10:55",
+   "side": "buy",
+   "code": "000680",
+   "name": "山推股份",
+   "price": 8.28,
+   "rule": "二级信号",
+   "expect": "跟随二级信号源",
    "outcomes": {},
    "verdict": null
   }
