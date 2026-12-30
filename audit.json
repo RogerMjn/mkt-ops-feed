@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 09:30",
+ "generated": "2026-12-30 09:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1554,6 +1554,17 @@
    "price": 6.89,
    "rule": "事件驱动",
    "expect": "快讯催化",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-30 09:40",
+   "side": "sell",
+   "code": "301165",
+   "name": "锐捷网络",
+   "price": 79.58,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
