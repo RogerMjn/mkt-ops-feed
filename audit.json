@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 15:30",
+ "generated": "2026-12-30 15:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1488,8 +1488,10 @@
    "price": 9.46,
    "rule": "动量轮动",
    "expect": "跟随相对强势",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -6.13
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-29 09:36",
@@ -1499,8 +1501,10 @@
    "price": 79.93,
    "rule": "动量轮动",
    "expect": "跟随相对强势",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 1.79
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-29 10:41",
@@ -1510,8 +1514,10 @@
    "price": 73.61,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 11.94
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-29 10:54",
@@ -1521,8 +1527,10 @@
    "price": 385.72,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": -4.53
+   },
+   "verdict": "bad"
   },
   {
    "ts": "12-29 10:55",
@@ -1532,8 +1540,10 @@
    "price": 44.45,
    "rule": "二级信号",
    "expect": "跟随二级信号源",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 5.02
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-29 13:12",
@@ -1543,8 +1553,10 @@
    "price": 76.5,
    "rule": "主动调仓",
    "expect": "改善结构",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 7.71
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-29 14:09",
@@ -1554,8 +1566,10 @@
    "price": 6.89,
    "rule": "事件驱动",
    "expect": "快讯催化",
-   "outcomes": {},
-   "verdict": null
+   "outcomes": {
+    "t1": 1.16
+   },
+   "verdict": "good"
   },
   {
    "ts": "12-30 09:40",
