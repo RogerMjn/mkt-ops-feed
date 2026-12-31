@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 14:30",
+ "generated": "2026-12-31 14:45",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1667,6 +1667,17 @@
    "price": 48.06,
    "rule": "止盈",
    "expect": "锁定利润",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-31 14:40",
+   "side": "buy",
+   "code": "601298",
+   "name": "青岛港",
+   "price": 11.87,
+   "rule": "主动调仓",
+   "expect": "改善结构",
    "outcomes": {},
    "verdict": null
   }
