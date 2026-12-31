@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 13:45",
+ "generated": "2026-12-31 14:00",
  "note": "脱敏决策记录：不含份额/金额/账户规模；供第三方模型复核",
  "records": [
   {
@@ -1656,6 +1656,17 @@
    "price": 1.17,
    "rule": "二级信号",
    "expect": "跟随二级信号源",
+   "outcomes": {},
+   "verdict": null
+  },
+  {
+   "ts": "12-31 13:50",
+   "side": "sell",
+   "code": "300346",
+   "name": "南大光电",
+   "price": 48.06,
+   "rule": "止盈",
+   "expect": "锁定利润",
    "outcomes": {},
    "verdict": null
   }
